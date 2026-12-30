@@ -187,6 +187,8 @@
     "checkoutUnpublished": "This course isn't available for purchase right now."
   },
   "explore": {
+    "viewCourse": "View Course",
+    "buyNow": "Buy Now",
     "title": "Explore Online Courses",
     "subtitle": "Discover curated courses from top-class instructors.",
     "searchPlaceholder": "Search by course title or instructors",

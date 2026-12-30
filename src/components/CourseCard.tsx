@@ -1,3 +1,5 @@
+import { useTranslation } from 'react-i18next'
+
 import { Button, type ButtonVariant } from '@/components/Button'
 import { Card } from '@/components/Card'
 import { CourseCoverImage, CourseProgressRow, CourseStatsRow } from '@/components/CourseCardParts'
@@ -18,6 +20,8 @@ const ctaVariantByStatus: Record<Status, ButtonVariant> = {
  * unchanged from before this refactor — see StyleGuide.tsx.
  */
 export function CourseCard(props: CourseCardProps) {
+  const { t } = useTranslation()
+
   return (
     <Card padded={false} className="overflow-hidden">
       <CourseCoverImage
@@ -33,11 +37,15 @@ export function CourseCard(props: CourseCardProps) {
           <p className="text-sm text-muted">By {props.instructorName}</p>
         </div>
 
-        {props.variant === 'catalog' ? (
+        {props.variant === 'catalog' && props.owned ? (
+          <Button variant="primary" className="w-full" onClick={props.onViewClick}>
+            {t('explore.viewCourse')}
+          </Button>
+        ) : props.variant === 'catalog' ? (
           <div className="flex items-center gap-3">
             <p className="flex-1 font-bold">{formatIdr(props.price)}</p>
             <Button variant="accent" className="w-[120px]" onClick={props.onBuyClick}>
-              Buy Now
+              {t('explore.buyNow')}
             </Button>
           </div>
         ) : (
