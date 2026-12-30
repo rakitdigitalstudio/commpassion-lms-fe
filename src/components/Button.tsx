@@ -4,7 +4,7 @@ import { SpinnerIcon } from '@/components/icons'
 
 /**
  * `success` isn't in Ticket #6's todo list (primary/accent/outline only)
- * but the Purchases mockup's "View Certificate" CTA is a distinct green
+ * but the Purchases mockup's completed-course CTA is a distinct green
  * button — added to match the screenshot rather than force it into an
  * existing variant. Flagged in TODO.md.
  */

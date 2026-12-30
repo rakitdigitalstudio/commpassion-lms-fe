@@ -119,9 +119,7 @@
     "welcomeNew": "Selamat datang, {{name}}!",
     "subtitle": "Berikut yang terjadi dengan pembelajaran Anda hari ini.",
     "stats": {
-      "learningList": "Daftar Belajar Saya",
-      "certificates": "Sertifikat Saya",
-      "certificatesInReview": "Sertifikat Sedang Ditinjau"
+      "learningList": "Daftar Belajar Saya"
     },
     "learningProgress": "Progres Belajar",
     "viewAll": "Lihat Semua",
@@ -157,7 +155,7 @@
     "cta": {
       "start": "Mulai Kursus",
       "continue": "Lanjutkan Kursus",
-      "viewCertificate": "Lihat Sertifikat"
+      "review": "Tinjau Kursus"
     },
     "emptyHeading": "Perjalanan belajar Anda dimulai di sini",
     "emptySubtext": "Anda belum mendaftar di kursus apa pun. Jelajahi katalog kami dan temukan sesuatu yang membangkitkan rasa ingin tahu Anda.",

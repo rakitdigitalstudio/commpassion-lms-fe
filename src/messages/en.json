@@ -119,9 +119,7 @@
     "welcomeNew": "Welcome, {{name}}!",
     "subtitle": "Here's what's happening with your learning today.",
     "stats": {
-      "learningList": "My Learning List",
-      "certificates": "My Certificates",
-      "certificatesInReview": "Certificates In Review"
+      "learningList": "My Learning List"
     },
     "learningProgress": "Learning Progress",
     "viewAll": "View All",
@@ -157,7 +155,7 @@
     "cta": {
       "start": "Start Course",
       "continue": "Continue Course",
-      "viewCertificate": "View Certificate"
+      "review": "Review Course"
     },
     "emptyHeading": "Your learning journey starts here",
     "emptySubtext": "You haven't enrolled in any courses yet. Explore our catalog and find something that sparks your curiosity.",

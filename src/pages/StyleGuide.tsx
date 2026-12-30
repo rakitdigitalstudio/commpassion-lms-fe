@@ -119,8 +119,6 @@ export function StyleGuide() {
         <h2 className="text-h2 font-semibold mb-4">Stat cards</h2>
         <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
           <StatCard label="My Learning List" value={8} color="primary" />
-          <StatCard label="My Certificates" value={5} color="highlight" />
-          <StatCard label="Certificates In Review" value={1} color="warning" />
           <StatCard label="My Learning List" value={0} muted />
         </div>
       </section>
@@ -150,7 +148,7 @@ export function StyleGuide() {
             moduleCount={6}
             status="completed"
             progress={100}
-            ctaLabel="View Certificate"
+            ctaLabel="Review Course"
           />
           <CourseCard
             variant="catalog"
