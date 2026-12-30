@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 
 import { useGetCoursesQuery } from '@/api/courses/queries/useGetCoursesQuery'
+import { useGetUserCoursesQuery } from '@/api/user/queries/useGetUserCoursesQuery'
 import { AppShell } from '@/components/AppShell'
 import { Button } from '@/components/Button'
 import { CourseCard } from '@/components/CourseCard'
@@ -44,6 +45,9 @@ export function Explore() {
   const coursesQuery = useGetCoursesQuery({ search, page, pageSize })
   const result = coursesQuery.data
   const courses = result?.items ?? []
+  // Guests own nothing, so only ask once signed in.
+  const userCoursesQuery = useGetUserCoursesQuery({ enabled: !!user })
+  const ownedIds = new Set(userCoursesQuery.data?.map((course) => course.courseId))
   // Still typing, or the new page/search is in flight.
   const isSearching = query.trim() !== search || coursesQuery.isPlaceholderData
 
@@ -70,7 +74,7 @@ export function Explore() {
   }
 
   let results
-  if (coursesQuery.isLoading) {
+  if (coursesQuery.isLoading || userCoursesQuery.isLoading) {
     results = (
       <div className="flex justify-center py-16 text-muted">
         <SpinnerIcon className="h-8 w-8" />
@@ -120,6 +124,8 @@ export function Explore() {
             instructorName={course.instructorName}
             imageSrc={course.imageSrc}
             price={course.price}
+            owned={ownedIds.has(course.courseId)}
+            onViewClick={() => navigate(`/courses/${course.courseId}`)}
             onBuyClick={() => {
               const returnTo = `/courses/${course.courseId}`
 

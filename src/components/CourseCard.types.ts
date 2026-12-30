@@ -15,6 +15,9 @@ export interface CatalogCourseCardProps extends CourseCardBase {
   /** IDR */
   price: number
   onBuyClick?: () => void
+  /** Already purchased: shows "View Course" in place of price and Buy Now. */
+  owned?: boolean
+  onViewClick?: () => void
 }
 
 export interface PurchasedCourseCardProps extends CourseCardBase {

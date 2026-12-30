@@ -187,6 +187,8 @@
     "checkoutUnpublished": "Kursus ini belum tersedia untuk dibeli saat ini."
   },
   "explore": {
+    "viewCourse": "Lihat Kursus",
+    "buyNow": "Beli Sekarang",
     "title": "Jelajahi Kursus Online",
     "subtitle": "Temukan kursus pilihan dari instruktur kelas atas.",
     "searchPlaceholder": "Cari berdasarkan judul kursus atau instruktur",
