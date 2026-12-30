@@ -75,20 +75,6 @@ export function Dashboard() {
           muted={isNewUser}
           className="flex-1"
         />
-        <StatCard
-          label={t('dashboard.stats.certificates')}
-          value={stats?.certificatesCount ?? 0}
-          color="highlight"
-          muted={isNewUser}
-          className="flex-1"
-        />
-        <StatCard
-          label={t('dashboard.stats.certificatesInReview')}
-          value={stats?.certificatesInReview ?? 0}
-          color="warning"
-          muted={isNewUser}
-          className="flex-1"
-        />
       </div>
 
       {isNewUser ? (

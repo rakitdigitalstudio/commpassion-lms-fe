@@ -18,7 +18,7 @@ type Filter = 'all' | 'in-progress' | 'completed'
 const CTA_LABEL_KEYS: Record<CourseProgressStatus, string> = {
   'not-started': 'purchases.cta.start',
   'in-progress': 'purchases.cta.continue',
-  completed: 'purchases.cta.viewCertificate',
+  completed: 'purchases.cta.review',
 }
 
 export function Purchases() {
@@ -122,9 +122,6 @@ export function Purchases() {
                 status={course.status}
                 progress={course.progress}
                 ctaLabel={t(CTA_LABEL_KEYS[course.status])}
-                // Routes every CTA (Continue/Start/View Certificate) to the
-                // course detail page — no dedicated certificate page exists
-                // yet, so "View Certificate" lands there too for now.
                 onCtaClick={() => navigate(`/courses/${course.courseId}`)}
               />
             ))}

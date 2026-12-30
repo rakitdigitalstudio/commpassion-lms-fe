@@ -159,7 +159,7 @@ Shared, reusable UI components live in `src/components/`. Visit
 
 - `Button` — `primary` / `accent` / `outline` / `success` variants.
   `success` isn't in Ticket #6's original list; added to match the
-  Purchases mockup's green "View Certificate" CTA.
+  Purchases mockup's green CTA for completed courses.
 - `StatusBadge` — `completed` / `in-progress` / `not-started`.
 - `Progress` — the universal progress bar. `value` (0-100) plus plain CSS
   color strings for `trackColor` (default `#D9D9D980`, i.e. `#D9D9D9` at
